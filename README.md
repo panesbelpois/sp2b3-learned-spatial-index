@@ -123,5 +123,3 @@ Sistem berhasil menunjukkan **peningkatan kecepatan pencarian (*speedup*) secara
 
 Target performa tercapai dengan gemilang: **Latensi kueri berhasil ditekan hingga konsisten berada di bawah batas 200ms**, memastikan bahwa Sistem Peringatan Dini (EWS) dapat memberikan notifikasi bencana dengan instan dan tanpa *delay* yang berarti. ⚡
 
----
-*Dibuat dengan ❤️ oleh Kelompok 4*
